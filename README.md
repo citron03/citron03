@@ -54,11 +54,11 @@ Last Updated: Monday, November 30th, 2026, 7:12:27 AM
 
 # Tistory
 <!-- BLOG-POST-LIST:START -->
+- [함수 호출 앞에 void를 붙이는 이유 &amp;mdash; void fn&lpar;&rpar;은 왜 쓰는 걸까?](https://citron031.tistory.com/385)
 - [jQuery.noConflict&lpar;&rpar; &amp;mdash; $ 충돌, 관리하기.](https://citron031.tistory.com/384)
 - [FE 개발자를 위한 배포 인프라 입문 &amp;mdash; GitHub Actions부터 Harbor, Argo CD, Rancher까지](https://citron031.tistory.com/382)
 - [semantic-release, 사용하면 뭐가 좋을까? &amp;mdash; 버전 관리부터 배포 자동화까지](https://citron031.tistory.com/380)
 - [Capacitor로 웹앱을 앱스토어에 올리는 법 &amp;mdash; 네이티브 래퍼가 뭔지부터 알아보자](https://citron031.tistory.com/367)
-- [프론트엔드 개발자를 위한 Multipart 알아보기 ⚡️](https://citron031.tistory.com/364)
 <!-- BLOG-POST-LIST:END -->
 
 <!---
